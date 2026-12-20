@@ -1,0 +1,16 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFF7ED"
+    },
+    {
+      "name": "brand_orange",
+      "value": "#FFFF6B35"
+    },
+    {
+      "name": "page_background",
+      "value": "#FFF5F7FA"
+    }
+  ]
+}

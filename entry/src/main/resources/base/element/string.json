@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "觅食 V8.0 entry 模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "觅食主窗口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "觅食"
+    },
+    {
+      "name": "PayAbility_desc",
+      "value": "收银台独立窗口"
+    },
+    {
+      "name": "PayAbility_label",
+      "value": "收银台"
+    }
+  ]
+}

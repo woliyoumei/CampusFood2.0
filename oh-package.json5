@@ -1,0 +1,12 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "mishi",
+  "version": "0.8.0",
+  "description": "觅食 HarmonyOS V8.0 · 动画与数据在线化",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@ohos/axios": "2.2.4"
+  }
+}

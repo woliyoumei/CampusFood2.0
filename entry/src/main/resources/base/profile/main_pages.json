@@ -1,0 +1,15 @@
+{
+  "src": [
+    "pages/Splash",
+    "pages/HomePage",
+    "pages/SearchPage",
+    "pages/Menu",
+    "pages/Cart",
+    "pages/Detail",
+    "pages/DeliveryPage",
+    "pages/OrderPage",
+    "pages/CommentPage",
+    "pages/SettingPage",
+    "pages/PayPage"
+  ]
+}
